@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi there, I'm Antonio Rocher
 
-<!--
-**AntonioRocher/AntonioRocher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Master's student in Computer Science with a concentration in Cyber Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in:
+
+* Cybersecurity
+* Penetration Testing
+* Bug Bounties
+* Capture The Flag (CTF) Challenges
+* Blockchain Development
+* Cloud Security
+
+## Projects
+
+### AuditCredential Blockchain Project
+
+A permissioned blockchain platform designed to store validated cybersecurity audit credentials and provide anonymized benchmarking for organizations.
+
+**Technologies:** Solidity, Hardhat, Ethereum, Smart Contracts
+
+### Cloud-Based Linux Monitoring
+
+Built a cloud-hosted Linux monitoring solution that tracks system performance and implements firewall and IP filtering controls.
+
+**Technologies:** Linux, Google Cloud Platform, Git, GitHub
+
+### Hacker101 CTF Challenges
+
+Completed hands-on security challenges involving:
+
+* SQL Injection
+* Cross-Site Scripting (XSS)
+* Broken Access Control
+* Web Application Security Testing
+
+## Skills
+
+| Category      | Technologies                                              |
+| ------------- | --------------------------------------------------------- |
+| Programming   | Python, Java, C++, JavaScript                             |
+| Cybersecurity | Burp Suite, Penetration Testing, Vulnerability Assessment |
+| Cloud         | Google Cloud Platform                                     |
+| Development   | Git, GitHub, Linux                                        |
+| Blockchain    | Solidity, Hardhat                                         |
+
+
+
+## Fun Fact
+
+I enjoy playing video games while continuing to learn new cybersecurity techniques.
